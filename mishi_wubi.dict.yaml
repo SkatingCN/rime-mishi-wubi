@@ -41,7 +41,6 @@ encoder:
 从命	aaas	100
 金领	aaaw	100
 鑫	aaax	100
-𨰻	aaay	100
 众	aaaz	100
 耸	aab	100
 众院	aabi	100
@@ -66,7 +65,6 @@ encoder:
 从头	aadp	100
 金粉	aadr	100
 金工	aads	100
-𰽪	aadt	100
 坐姿	aadu	100
 耸动	aady	100
 金山	aaee	100
@@ -764,7 +762,6 @@ encoder:
 𬭬	afew	100
 众目睽睽	afff	100
 全责	affh	100
-𠓾	affq	200
 鑺	affq	100
 全球	affs	100
 全班	affw	100
@@ -1987,7 +1984,6 @@ encoder:
 合约	aslb	100
 钝	asld	100
 合意	asli	100
-𨰣	asll	100
 愈发	aslr	100
 合编	aslw	100
 钚	asm	100
@@ -2120,7 +2116,6 @@ encoder:
 舍	at	100
 铜墙铁壁	atap	100
 舍命	atas	100
-𨛭	atbs	100
 舍己	atcl	100
 销声匿迹	atcw	100
 𰾛	atdj	100
@@ -2211,7 +2206,6 @@ encoder:
 人多嘴杂	auoj	100
 铭	auom	100
 𬬿	auoz	100
-𨩉	auph	100
 鿭	aupn	100
 锋刃	auqw	100
 铭牌	aure	100
@@ -2246,7 +2240,6 @@ encoder:
 𬭛	avkb	100
 舍我其谁	avkw	100
 合法权益	avmk	100
-𨫟	avml	100
 拿手好戏	avnk	100
 贪污犯	avqb	100
 含沙射影	avri	100
@@ -2677,9 +2670,8 @@ encoder:
 巴	bbb	200
 包	bbb	100
 刨除	bbba	100
-包包	bbbb	300
-巴	bbbb	200
-𨚔	bbbb	100
+包包	bbbb	200
+巴	bbbb	100
 巴乌	bbbj	100
 包间	bbci	100
 包养	bbdf	100
@@ -2952,7 +2944,6 @@ encoder:
 褧	bhgj	100
 乌烟瘴气	bhgq	100
 阻燃	bhhu	100
-𦖠	bhhy	100
 阻遏	bhib	100
 阻塞	bhif	100
 阻拦	bhjd	100
@@ -2967,7 +2958,6 @@ encoder:
 阻截	bhkl	100
 阻难	bhkr	100
 导火线	bhll	100
-𨸝	bhls	100
 阻绝	bhlu	100
 聊以	bhlw	100
 隐私权	bhmk	100
@@ -3444,7 +3434,6 @@ encoder:
 随意性	blxr	200
 阶级性	blxr	100
 陪衬	blyc	100
-𦔮	blz	100
 陪笑	blzr	100
 刨根问底	bmcg	100
 随想曲	bmck	100
@@ -4994,7 +4983,6 @@ encoder:
 蜊	chj	100
 蜊	chjl	100
 蝌	chk	100
-𧎚	chkd	100
 蝌	chkk	100
 闪烁其词	chkw	100
 𬮟	chl	100
@@ -5185,8 +5173,8 @@ encoder:
 髅	cjnl	100
 骨朵	cjnm	100
 邪路	cjnu	100
-𱅮	cjnx	200
-𧐔	cjnx	100
+𧐔	cjnx	200
+𱅮	cjnx	100
 髂	cjo	100
 骼	cjog	100
 骺	cjoh	200
@@ -5263,7 +5251,6 @@ encoder:
 髎	cjxl	100
 骹	cjxq	100
 匠心	cjxw	100
-𩪁	cjyg	100
 邪神	cjyi	100
 牙鲆	cjys	100
 雅言	cjyy	100
@@ -6288,7 +6275,6 @@ encoder:
 区域性	ctxr	100
 寸土必争	ctxu	100
 周礼	ctyl	100
-𧉧	ctyq	100
 周长	ctzr	100
 蚊	cu	200
 阎	cu	100
@@ -8296,7 +8282,6 @@ encoder:
 坚持	dkjt	100
 紧挨	dkjy	100
 斗鸡	dkkb	100
-𣁾	dkkd	100
 竖直	dkkh	100
 竖	dkl	100
 糍	dklc	100
@@ -9753,7 +9738,6 @@ encoder:
 半票	dtxd	100
 半盔	dtxh	100
 兽性	dtxr	100
-𥺃	dtxz	100
 半裸	dtyi	100
 尊老爱幼	dtzl	100
 次	du	200
@@ -10379,7 +10363,6 @@ encoder:
 动土	dytt	100
 云雾	dytu	100
 精神文明	dyui	100
-𠗕	dyuj	100
 运用	dyur	300
 动用	dyur	200
 未能免俗	dyur	100
@@ -11180,7 +11163,6 @@ encoder:
 灵异	ehbk	100
 𲆔	ehbl	100
 峁	ehbm	100
-𨜓	ehbz	100
 灵丹	ehcw	100
 灵巧	ehds	100
 灵魂	ehdy	200
@@ -11240,10 +11222,9 @@ encoder:
 贞	ehz	100
 灵长	ehzr	200
 灵符	ehzr	100
-常	ei	400
-旧	ei	300
-党	ei	200
-龸	ei	100
+常	ei	300
+旧	ei	200
+党	ei	100
 赏金	eiaa	100
 赏银	eiae	100
 赏钱	eial	100
@@ -11567,7 +11548,6 @@ encoder:
 悲观失望	ekqw	100
 寻欢作乐	ekrh	100
 卡斯特	ekrj	100
-𡸷	ekrq	100
 嵌入	ekrw	100
 光芒万丈	eksx	100
 峄	ekt	100
@@ -11648,7 +11628,6 @@ encoder:
 㟂	emdm	100
 寻根究底	emig	100
 当机立断	emld	100
-𡹇	emml	100
 卢森堡	emro	100
 嵖	ems	100
 嵖	emsc	100
@@ -11866,8 +11845,7 @@ encoder:
 崛	epej	100
 嵋	epf	100
 退避三舍	epfa	100
-嵋	epfm	200
-𢃼	epfm	100
+嵋	epfm	100
 崌	epg	100
 崌	epgj	100
 卢比	epgl	100
@@ -11912,8 +11890,6 @@ encoder:
 屴	eql	100
 屹立	eqll	100
 屹	eqly	100
-𢁾	eqoc	100
-𡶐	eqoq	100
 岧	eqot	100
 上气不接下气	eqsq	100
 𱜎	eqtm	100
@@ -12441,7 +12417,6 @@ encoder:
 餐巾	euee	100
 峰	euef	100
 餐桌	euei	100
-𡶶	euej	100
 峥嵘	euek	100
 巍然屹立	euel	100
 餐点	eueo	100
@@ -12460,6 +12435,7 @@ encoder:
 餐后	euhs	100
 削	euj	200
 峥	euj	100
+削掉	euje	200
 崩掉	euje	100
 刿	eujg	100
 峰顶	eujs	100
@@ -12757,8 +12733,7 @@ encoder:
 秦	fahq	100
 㻌	faht	100
 珍稀	fahx	100
-春	faic	200
-𪂹	faic	100
+春	faic	100
 春宵	faie	100
 珍宝	faif	200
 春寒	faif	100
@@ -12910,7 +12885,6 @@ encoder:
 骜	fbq	100
 骜	fbqa	100
 珞巴族	fbqq	100
-𤩄	fbrz	100
 艳阳天	fbsp	100
 熬到	fbsy	200
 𱉍	fbsy	100
@@ -13147,7 +13121,6 @@ encoder:
 眼瞎	fefi	100
 琥珀	fefn	100
 眼珠	fefq	100
-𥌑	fefr	100
 眼球	fefs	100
 目睹	feft	100
 目眩	fefw	100
@@ -13351,8 +13324,7 @@ encoder:
 四通	feyu	100
 罩衫	feyx	100
 璩	fez	100
-丰乳	fezj	300
-𤧣	fezj	200
+丰乳	fezj	200
 睷	fezj	100
 璩	fezq	100
 王	ff	200
@@ -13466,7 +13438,6 @@ encoder:
 表内	fgca	100
 瞎胡闹	fgcw	100
 表决	fgdc	100
-𤤖	fgdf	100
 表弟	fgdg	100
 表单	fgdi	100
 表示	fgdp	200
@@ -13534,7 +13505,6 @@ encoder:
 表语	fgww	100
 珬	fgwx	100
 表情	fgxf	100
-𤧻	fgzt	100
 表盘	fgzv	100
 责	fh	200
 瞅	fh	100
@@ -13614,7 +13584,6 @@ encoder:
 瞎火	fihh	100
 理赔	fihl	100
 理财	fihs	100
-𤦌	fihy	100
 琯	fii	100
 琩	fiic	100
 理由	fiie	100
@@ -13631,8 +13600,7 @@ encoder:
 琨	filk	100
 理发	filr	100
 瞎编	filw	100
-三字经	fily	200
-𤤺	fily	100
+三字经	fily	100
 琛	fim	100
 琛	fimc	100
 理想	fimf	200
@@ -13768,13 +13736,11 @@ encoder:
 羁留	fkhw	200
 置留	fkhw	100
 置	fkhz	100
-𤫇	fkiy	100
 瞒报	fkjb	100
 弄掉	fkje	100
 羁押	fkji	100
 瑐	fkjj	100
-置顶	fkjs	200
-𤩐	fkjs	100
+置顶	fkjs	100
 置换	fkju	100
 三叉戟	fkki	100
 羁勒	fkko	100
@@ -13796,10 +13762,8 @@ encoder:
 置喙	fkom	100
 弄回	fkoo	100
 𪻨	fkpd	100
-𤩸	fkpk	100
 羁	fkq	100
 青壮年	fkqc	100
-𤦈	fkqf	100
 羁	fkqj	100
 理直气壮	fkqk	100
 𫞧	fkql	100
@@ -13847,11 +13811,9 @@ encoder:
 𬎆	fkwy	100
 奉若神明	fkyi	100
 罗斯福	fkys	100
-置之	fkzz	200
-𤦧	fkzz	100
+置之	fkzz	100
 素	fl	100
 表彰会	flad	100
-𤤳	flan	100
 素人	flar	100
 素食	flaw	100
 春意阑珊	flcf	100
@@ -13926,7 +13888,6 @@ encoder:
 毒打	fmjj	100
 琴棋书画	fmjs	100
 毒丸	fmjw	100
-𥇦	fmjx	100
 毒草	fmki	100
 毒药	fmkl	100
 毒菌	fmko	100
@@ -13990,7 +13951,6 @@ encoder:
 玼	fnlc	100
 碧绿	fnle	100
 眦	fnlz	100
-𤤸	fnmd	100
 碧桃	fnmn	100
 睨	fnn	100
 秦始皇	fnnf	100
@@ -14089,7 +14049,6 @@ encoder:
 耗子	fpjj	100
 耗损	fpjo	100
 耓	fpjt	100
-𤦷	fpjy	100
 耔	fpjz	300
 𥇢	fpjz	200
 㻵	fpjz	100
@@ -14097,7 +14056,6 @@ encoder:
 耒	fpl	100
 表达式	fpld	100
 耗竭	fpli	100
-𤤗	fpln	200
 眤	fpln	100
 耕织	fplo	100
 罨	fply	100
@@ -14162,10 +14120,8 @@ encoder:
 斑驳陆离	fqbw	100
 玛雅	fqcj	100
 罗马数字	fqdi	100
-𤥽	fqdy	100
 珠光	fqes	100
 珠峰	fqeu	100
-𤤁	fqf	100
 玛瑙	fqfl	100
 珠玑	fqfn	100
 珠宝	fqif	100
@@ -14182,7 +14138,6 @@ encoder:
 珈	fqo	100
 珈	fqoj	100
 玿	fqos	100
-𤨦	fqoy	100
 罗马尼亚	fqps	100
 珠	fqpz	100
 珕	fqq	100
@@ -14261,7 +14216,6 @@ encoder:
 玳	frl	100
 玳	frld	100
 睡意	frli	100
-𤦸	frmb	100
 睡相	frmf	100
 睡梦	frmm	100
 寿桃	frmn	100
@@ -14269,7 +14223,6 @@ encoder:
 睡好	frnj	100
 珗	frnx	100
 珦	fro	100
-𤥢	froh	100
 帮困	from	100
 王公贵族	froq	100
 现代史	frox	200
@@ -14428,7 +14381,6 @@ encoder:
 三维	fslr	200
 三产	fslr	100
 三七	fsls	100
-𤤀	fslt	100
 三绝	fslu	100
 环	fsm	100
 球棒	fsmf	200
@@ -14496,7 +14448,6 @@ encoder:
 表面文章	fsul	100
 三角	fsuu	200
 三月	fsuu	100
-𤧶	fsux	100
 三江	fsvd	200
 三洋	fsvd	100
 环游	fsvq	100
@@ -14524,7 +14475,6 @@ encoder:
 三等	fszt	100
 署	ft	100
 睦邻	ftaw	100
-𤣰	ftb	100
 罢职	ftbo	100
 环境卫生	ftbr	100
 瓀	ftd	100
@@ -14546,10 +14496,8 @@ encoder:
 罢了	ftjj	100
 㻬	ftjt	100
 三教九流	ftjv	100
-𤫑	ftkx	100
 罫	ftmg	100
 瑞雪兆丰年	ftnq	100
-𤫢	ftol	100
 瞦	ftox	100
 环境保护	ftrj	100
 罢休	ftrm	100
@@ -14702,7 +14650,6 @@ encoder:
 静听	fuoj	100
 罗圈	fuok	100
 珞	fuol	100
-𤥁	fuom	100
 睁圆	fuoo	200
 罗口	fuoo	100
 靓号	fuos	100
@@ -14862,15 +14809,13 @@ encoder:
 玉树	fwmk	100
 玉林	fwmm	100
 班机	fwmn	100
-𤥂	fwmy	100
 琉	fwn	100
 丰衣足食	fwna	100
 珫	fwnc	200
 𥅻	fwnc	100
 玉帛	fwne	100
 玉皇	fwnf	100
-琉	fwnl	200
-𤦻	fwnl	100
+琉	fwnl	100
 玉女	fwnn	100
 罚跪	fwnu	100
 班风	fwnx	100
@@ -14913,7 +14858,6 @@ encoder:
 玉帝	fwwd	100
 睙	fwwl	100
 班房	fwwp	100
-𤥿	fwwy	100
 珓	fwxj	100
 玉龙	fwxl	100
 理论性	fwxr	100
@@ -14939,8 +14883,7 @@ encoder:
 罹难	fxkr	100
 瞫	fxks	100
 瞟	fxp	100
-瞟	fxpp	200
-𤨧	fxpp	100
+瞟	fxpp	100
 珌	fxr	100
 珌	fxrb	100
 珛	fxu	100
@@ -14949,7 +14892,6 @@ encoder:
 睡懒觉	fxvi	100
 罗布泊	fxvn	100
 眬	fxw	100
-𤤒	fxwb	100
 珑	fxwl	200
 眬	fxwl	100
 静悄悄	fxxe	100
@@ -14994,7 +14936,6 @@ encoder:
 睬	fzm	100
 睬	fzmc	100
 瑫	fznt	100
-𥉐	fzpq	100
 瑶族	fzqq	100
 瞬息	fzrf	100
 置之不理	fzsf	100
@@ -15148,7 +15089,6 @@ encoder:
 𫸩	gcx	100
 𫸩	gcxk	100
 古已有之	gcxz	100
-𪊶	gczt	100
 费	gd	200
 弱	gd	100
 弹仓	gdab	100
@@ -15157,8 +15097,7 @@ encoder:
 艴	gdb	100
 𰻳	gdbb	100
 䣅	gdbc	100
-艴	gdbf	200
-𨚓	gdbf	100
+艴	gdbf	100
 疗养院	gdbi	100
 鄏	gdbr	100
 辱	gdc	100
@@ -15272,6 +15211,7 @@ encoder:
 成功率	gdwl	100
 唇膏	gdwo	100
 费话	gdwr	100
+唇语	gdww	100
 遮羞布	gdxe	100
 弹性	gdxr	100
 费心	gdxw	100
@@ -15900,7 +15840,6 @@ encoder:
 厝	gkic	300
 厮守	gkic	200
 瘄	gkic	100
-𪇵	gkig	100
 度日	gkii	100
 庴	gkij	100
 度量	gkis	200
@@ -15999,8 +15938,7 @@ encoder:
 比萨	glkb	200
 毕	glkb	100
 比对	glkc	100
-辜	glkg	200
-𨐒	glkg	100
+辜	glkg	100
 比索	glki	100
 瘴	glkz	200
 强颜欢笑	glkz	100
@@ -17632,7 +17570,6 @@ encoder:
 赠品	hdoo	100
 赠别	hdoq	200
 科别	hdoq	100
-𠿟	hdow	100
 秣	hdp	100
 秣	hdpm	100
 烂尾	hdpp	100
@@ -17857,10 +17794,8 @@ encoder:
 爊	hgia	100
 穮	hgib	100
 赈灾	hgih	100
-𥟠	hgij	100
 利比里亚	hgis	100
 𤇃	hgjl	100
-𰨜	hgk	300
 𤆓	hgk	200
 𰨜	hgk	100
 印度支那	hgku	100
@@ -17872,7 +17807,6 @@ encoder:
 煻	hgot	100
 印度尼西亚	hgps	100
 㷧	hgpy	100
-𱪪	hgql	200
 𱪪	hgql	100
 反腐倡廉	hgrg	100
 赃物	hgrj	200
@@ -18442,7 +18376,6 @@ encoder:
 质量	hkis	100
 乘客	hkiu	100
 反映	hkiv	100
-𤏸	hkiz	100
 剩	hkj	100
 赎买	hkjd	100
 返抵	hkjh	100
@@ -19523,8 +19456,7 @@ encoder:
 灶膛	htue	100
 烤肠	htuj	200
 稷	htuj	100
-烤饼	htul	200
-𤊥	htul	100
+烤饼	htul	100
 煟	htuw	100
 熆	htvh	100
 烤漆	htvm	100
@@ -19861,7 +19793,6 @@ encoder:
 炉台	hwyo	100
 留言	hwyy	100
 遛	hwz	100
-𤐶	hwzh	100
 遛	hwzl	100
 稀	hx	200
 烯	hx	100
@@ -20133,7 +20064,6 @@ encoder:
 安全感	iags	100
 畅销书	iajj	100
 昑	iajq	100
-𣈥	iajt	100
 愚人节	iakb	100
 寝食难安	iaki	100
 军令状	iakp	100
@@ -20650,7 +20580,6 @@ encoder:
 寂	iekj	100
 时光荏苒	iekk	100
 甲苯	iekm	100
-𣆲	iekq	100
 是非颠倒	iekr	100
 鸭苗	iekt	100
 晃荡	iekv	100
@@ -20675,7 +20604,6 @@ encoder:
 穿堂风	ienx	100
 迪吧	ieob	100
 申遗	ieoe	100
-𣇉	ieoj	100
 鸭嘴	ieon	100
 邮品	ieoo	100
 宭	ieoq	100
@@ -21461,7 +21389,6 @@ encoder:
 早餐	ikeu	100
 早春	ikfa	100
 星期四	ikfe	100
-𣌓	ikfh	100
 早睡	ikfr	100
 星期三	ikfs	100
 早班	ikfw	100
@@ -21542,7 +21469,6 @@ encoder:
 暴徒	ikpt	200
 宽待	ikpt	100
 早年	ikqc	100
-𣇷	ikqf	100
 暴力	ikqj	100
 早知	ikqp	100
 宽边	ikqz	100
@@ -22093,7 +22019,6 @@ encoder:
 军迷	ipdz	100
 军垦	ipeg	100
 军帽	ipei	100
-𣈲	ipfm	100
 家徒四壁	ipfp	100
 军费	ipgd	100
 军威	ipgs	100
@@ -22405,14 +22330,13 @@ encoder:
 窝案	irin	200
 窃案	irin	100
 空军	irip	100
-星星	irir	800
-星空	irir	700
-窗帘	irir	600
-牢牢	irir	500
-窈窕	irir	400
-窟窿	irir	300
-星宿	irir	200
-𪃾	irir	100
+星星	irir	700
+星空	irir	600
+窗帘	irir	500
+牢牢	irir	400
+窈窕	irir	300
+窟窿	irir	200
+星宿	irir	100
 容量	iris	200
 宿	iris	100
 空额	iriu	100
@@ -22624,8 +22548,7 @@ encoder:
 穷举	irvs	100
 宪法	irvt	200
 窕	irvt	100
-突	irw	200
-㓁	irw	100
+突	irw	100
 空论	irwa	100
 空调	irwc	300
 牢记	irwc	200
@@ -22910,7 +22833,6 @@ encoder:
 定义	iswx	100
 宣布	isxe	100
 定情	isxf	100
-𣆳	isxg	100
 室友	isxk	100
 定性	isxr	300
 突破性	isxr	200
@@ -22970,7 +22892,6 @@ encoder:
 野营	itki	100
 冥思苦想	itkm	100
 野花	itkr	100
-𣌊	itkx	100
 曀	itky	100
 野菜	itkz	100
 里	itl	100
@@ -23487,6 +23408,7 @@ encoder:
 家燕	izko	100
 家眷	izkp	100
 家道	izkr	100
+家装	izkt	100
 晓之以理	izlf	100
 暖意	izli	100
 家纺	izlq	100
@@ -23624,7 +23546,6 @@ encoder:
 捡起	jatn	100
 抢劫	jaty	100
 抢滩	javk	100
-𢲡	javn	100
 捡漏	javp	100
 抢手	javr	100
 抢注	javw	100
@@ -24527,7 +24448,6 @@ encoder:
 振兴	jgvs	100
 批注	jgvw	100
 披衣	jgwg	100
-搣	jgwm	100
 披肩	jgwp	100
 指鹿为马	jgwq	100
 批评	jgws	200
@@ -26381,8 +26301,7 @@ encoder:
 蛋品	jnoo	100
 投喂	jnot	100
 挑唆	jnoy	100
-拍	jnp	200
-𤴔	jnp	100
+拍	jnp	100
 投奔	jnpk	200
 投屏	jnpk	100
 哥白尼	jnpl	100
@@ -26491,7 +26410,6 @@ encoder:
 可曾	jodv	100
 扣动	jody	100
 歌迷	jodz	100
-𢬢	joed	100
 孙中山	joee	100
 可悲	joef	100
 拐点	joeo	100
@@ -27115,6 +27033,7 @@ encoder:
 插手	jrvr	300
 携手	jrvr	200
 扒手	jrvr	100
+托举	jrvs	300
 推举	jrvs	200
 挺举	jrvs	100
 热血沸腾	jrvu	100
@@ -27124,8 +27043,7 @@ encoder:
 播讲	jrwd	100
 推让	jrwe	100
 推诿	jrwh	100
-托词	jrwj	200
-𢯺	jrwj	100
+托词	jrwj	100
 𰛅	jrwl	100
 推敲	jrwo	200
 挺高	jrwo	100
@@ -27213,6 +27131,7 @@ encoder:
 丁烷	jshi	100
 顶灯	jshj	100
 𪮶	jshl	100
+𱟭	jshm	100
 兵种	jsho	100
 颀	jshq	200
 𬱓	jshq	100
@@ -27397,7 +27316,6 @@ encoder:
 攉	jtfh	100
 持球	jtfs	100
 挂历	jtgq	100
-𢸍	jtgz	100
 撷	jth	200
 扞	jth	100
 挂科	jthd	100
@@ -27612,6 +27530,7 @@ encoder:
 换血	jurv	100
 挤入	jurw	200
 拥入	jurw	100
+换俘	jurz	100
 换来	jusd	100
 挣破	jusg	100
 掐灭	jush	200
@@ -27654,7 +27573,6 @@ encoder:
 换证	juws	100
 拥有	juxu	100
 换心	juxw	100
-𢜛	juxx	100
 拥	juy	200
 抈	juy	100
 换台	juyo	100
@@ -28344,7 +28262,6 @@ encoder:
 欺人太甚	kapk	100
 苶	kapn	100
 黄钟大吕	kapo	100
-𦯬	kaps	100
 茶缸	kaqe	100
 双人舞	kaqk	100
 苍生	karf	100
@@ -29176,7 +29093,6 @@ encoder:
 勘察	kfiu	100
 斯	kfj	100
 勘探	kfji	100
-𧂮	kfjj	100
 斯	kfjs	100
 斟	kfk	100
 朝三暮四	kfkf	100
@@ -29556,7 +29472,6 @@ encoder:
 真累	khtl	100
 真坏	khts	100
 薄利多销	khua	100
-𧄦	khuf	100
 直肠	khuj	100
 薐	khul	100
 直角	khuu	100
@@ -29605,8 +29520,7 @@ encoder:
 营销	kiae	100
 逆时针	kiak	100
 蒙人	kiar	100
-蓥	kiay	200
-𦴤	kiay	100
+蓥	kiay	100
 菀	kib	100
 草包	kibb	100
 遭际	kibd	100
@@ -29743,8 +29657,8 @@ encoder:
 劳损	kijo	100
 䵍	kijt	100
 荣登	kijw	100
-草	kik	200
-龺	kik	100
+𦭨	kijy	100
+草	kik	100
 黄芩	kika	100
 草鸡	kikb	200
 兼容并包	kikb	100
@@ -30098,7 +30012,6 @@ encoder:
 著书立说	kjlw	100
 又想	kjmf	200
 卖相	kjmf	100
-𧂈	kjmj	100
 菩提树	kjmk	100
 蔬	kjn	100
 觌	kjnd	100
@@ -30173,8 +30086,7 @@ encoder:
 又能	kjyu	100
 芓	kjz	100
 卖笑	kjzr	100
-欢歌笑语	kjzw	200
-𨗨	kjzw	100
+欢歌笑语	kjzw	100
 蒸笼	kjzx	100
 十	kk	300
 双	kk	200
@@ -30388,7 +30300,6 @@ encoder:
 双核	kkmw	100
 双栖	kkmx	100
 十足	kkne	100
-𡜦	kknh	100
 叠好	kknj	100
 十几	kknr	100
 支路	kknu	100
@@ -31004,14 +30915,12 @@ encoder:
 萸	kna	100
 萸	knay	100
 葩	knb	100
-𦶦	knbn	100
 葩	knbp	100
 薅	knc	100
 薅	knch	100
 苍白无力	kndq	100
 葟	knfh	100
 菇	kngg	100
-𦴣	kngy	100
 𬞟	knh	100
 𬞟	knhp	100
 妆容	knir	100
@@ -31093,7 +31002,6 @@ encoder:
 勤恳	koeg	100
 鞋帽	koei	100
 靷	koey	100
-𦬕	koez	100
 堇	kof	100
 雚	kofg	100
 堇	kofj	100
@@ -31139,8 +31047,7 @@ encoder:
 勤杂	kojm	100
 茶叶蛋	kojn	100
 鞭挞	kojp	100
-革	kok	200
-𦬅	kok	100
+革	kok	100
 鞁	kokb	300
 𱁴	kokb	200
 鞞	kokb	100
@@ -31274,9 +31181,8 @@ encoder:
 鞬	kozj	100
 鞭策	kozs	100
 鞭笞	kozy	100
-关	kp	300
-送	kp	200
-龹	kp	100
+关	kp	200
+送	kp	100
 送伞	kpad	100
 关键	kpae	100
 送钱	kpal	100
@@ -31472,7 +31378,6 @@ encoder:
 薇	kpu	100
 燕尾服	kpub	100
 蔚然	kpud	100
-𧃸	kpuh	100
 送饭	kpul	100
 关外	kpum	100
 送股	kpun	100
@@ -31992,7 +31897,6 @@ encoder:
 难求	krsv	100
 鹢	krsy	100
 董	krt	100
-𦯀	krtb	100
 茌	krtc	100
 首款	krtd	300
 花坛	krtd	200
@@ -32293,7 +32197,6 @@ encoder:
 蓍	ktis	100
 背地里	ktit	100
 圣明	ktiu	100
-𧅥	ktix	100
 著	ktiz	100
 苗子	ktjj	200
 著书	ktjj	100
@@ -32836,7 +32739,6 @@ encoder:
 南水北调	kvkw	100
 菠菜	kvkz	100
 茫	kvl	100
-𦴢	kvlc	100
 英式	kvld	300
 范式	kvld	200
 落红	kvld	100
@@ -32866,9 +32768,8 @@ encoder:
 鿊	kvnz	100
 落	kvo	100
 范围	kvod	100
-英国	kvof	300
-藩国	kvof	200
-𦹃	kvof	100
+英国	kvof	200
+藩国	kvof	100
 菏	kvoh	100
 落叶	kvok	100
 落	kvol	100
@@ -33074,7 +32975,6 @@ encoder:
 蓢	kwu	100
 蓢	kwul	100
 叉腰	kwux	100
-𦱀	kwuy	100
 荒漠	kwvk	300
 荒滩	kwvk	200
 蓄洪	kwvk	100
@@ -33163,7 +33063,6 @@ encoder:
 叛国	kxof	100
 判别	kxoq	100
 若	kxor	100
-𦲀	kxoy	100
 蔈	kxp	100
 蔈	kxpb	100
 惹得	kxpi	100
@@ -33301,7 +33200,6 @@ encoder:
 菜	kzmc	100
 菜根	kzme	100
 藐	kzn	100
-𦶢	kznh	100
 藐	kznm	100
 荽	kzns	100
 甘之如饴	kznu	100
@@ -33406,7 +33304,6 @@ encoder:
 纵谈	lawh	100
 以人为本	lawm	100
 纵情	laxf	100
-𦁤	laxn	100
 综合性	laxr	100
 纵有	laxu	100
 𬘝	laxz	100
@@ -33802,7 +33699,6 @@ encoder:
 收审	leii	100
 收容	leir	100
 绿野	leit	100
-丩	lej	100
 收拾	leja	100
 收报	lejb	100
 收买	lejd	100
@@ -36664,7 +36560,6 @@ encoder:
 标	mdp	100
 标	mdpb	100
 楼层	mdpd	100
-𣖙	mdpm	100
 柰	mdpn	100
 机动车	mdpp	100
 标尺	mdpw	100
@@ -36730,7 +36625,6 @@ encoder:
 榜上无名	medu	100
 档	mee	100
 档	meed	100
-𣗏	meef	100
 槯	mefc	100
 棑	mefp	100
 根	megg	100
@@ -37105,8 +36999,7 @@ encoder:
 樱桃	mhmn	100
 榴梿	mhmp	100
 板桥	mhmr	100
-板材	mhms	200
-𣟕	mhms	100
+板材	mhms	100
 柳杉	mhmx	100
 樱	mhn	100
 柳絮	mhno	100
@@ -37355,7 +37248,6 @@ encoder:
 树丛	mkaa	100
 槽钢	mkac	100
 权钱	mkal	100
-𰒆	mkam	200
 𣗊	mkam	100
 栉	mkb	100
 横队	mkba	100
@@ -37381,7 +37273,6 @@ encoder:
 枝丫	mkde	100
 模糊	mkdg	200
 柑	mkdg	100
-𣚭	mkdj	100
 横竖	mkdk	100
 横断	mkdl	100
 模数	mkdn	200
@@ -37398,7 +37289,6 @@ encoder:
 权责	mkfh	100
 槿	mkfj	100
 核黄素	mkfl	100
-𣗎	mkfq	100
 梅花鹿	mkgc	100
 树皮	mkge	300
 横店	mkge	200
@@ -37611,7 +37501,6 @@ encoder:
 械斗	mldk	100
 横七竖八	mldr	100
 栻	mlds	100
-𣏾	mlg	100
 𬃘	mlhe	100
 梓	mlk	200
 樟	mlk	100
@@ -37863,7 +37752,6 @@ encoder:
 机灵	mneh	100
 棉	mnem	100
 极点	mneo	100
-𣑲	mnep	100
 机群	mner	100
 机上	mnes	200
 极光	mnes	100
@@ -38081,7 +37969,6 @@ encoder:
 株连九族	mpjq	100
 椅背	mpkl	200
 相得益彰	mpkl	100
-𣖕	mpkp	100
 相辅相成	mpmg	100
 树大根深	mpmv	100
 横眉怒目	mpnf	100
@@ -38161,7 +38048,6 @@ encoder:
 桥头	mrdp	200
 榫头	mrdp	100
 桥	mrdq	100
-𣏴	mrdr	100
 松动	mrdy	100
 想入非非	mree	100
 桥上	mres	100
@@ -38375,7 +38261,6 @@ encoder:
 本校	msmw	100
 杌	msn	100
 母女	msnn	100
-𣓉	msns	100
 杌	msnw	100
 本国	msof	100
 核武器	msoo	100
@@ -38677,7 +38562,6 @@ encoder:
 柱状	mwkp	100
 榜首	mwkr	200
 校花	mwkr	100
-𣘚	mwks	100
 术前	mwku	100
 母夜叉	mwkw	100
 椊	mwkz	100
@@ -38803,7 +38687,6 @@ encoder:
 攀谈	mxwh	100
 栊	mxwl	100
 攀高	mxwo	100
-𣏞	mxwy	100
 杖	mxwz	100
 杺	mxx	100
 毋须	mxxs	100
@@ -38879,7 +38762,6 @@ encoder:
 路人皆知	nagq	100
 龈	nagy	100
 龃	nah	100
-𡝐	nahc	100
 龃	nahj	100
 步人后尘	nahp	100
 好人家	naiz	200
@@ -38980,7 +38862,6 @@ encoder:
 跑赢	nbwl	100
 跑遍	nbwp	100
 妁	nbws	100
-𡟟	nbxc	100
 跑酷	nbxr	100
 跑通	nbyu	100
 距	nc	100
@@ -39021,7 +38902,6 @@ encoder:
 路见不平	ncss	200
 姗	ncss	100
 𮱆	ncum	100
-𡛓	ncwd	100
 娴熟	ncwo	100
 距离	ncwx	100
 妪	ncx	100
@@ -39160,9 +39040,8 @@ encoder:
 嫭	nejh	100
 跟拍	nejn	100
 止损	nejo	100
-足	nejs	300
-⻊	nejs	200
-𧾷	nejs	100
+足	nejs	200
+⻊	nejs	100
 妇孺	nejt	100
 叟	nek	100
 踔	nekc	300
@@ -39177,8 +39056,6 @@ encoder:
 皑	nela	100
 妇幼	nelq	100
 足以	nelw	100
-𡡢	nemc	100
-𡛨	nemk	100
 蹦极	nemn	100
 㿠	nen	100
 足足	nene	200
@@ -39202,7 +39079,6 @@ encoder:
 风光旖旎	neqq	100
 止血	nerv	100
 止住	nerw	100
-𡛂	nery	100
 止	nes	100
 止	nese	100
 踹开	nesk	100
@@ -39222,7 +39098,6 @@ encoder:
 踃	neux	100
 止渴	nevi	100
 如虎添翼	nevj	100
-𡝯	nevl	200
 娽	nevl	100
 止水	nevv	300
 跋山涉水	nevv	200
@@ -39283,8 +39158,6 @@ encoder:
 皘	nfuq	100
 遑论	nfwa	100
 皇帝	nfwd	100
-𡛼	nfwy	100
-𡣺	nfxh	100
 遑	nfz	100
 遑	nfzh	100
 姑	ng	100
@@ -39458,7 +39331,6 @@ encoder:
 媢	nifm	100
 踢球	nifs	100
 𭑸	nign	100
-𡝮	nihy	100
 娼	nii	100
 娼	niic	100
 蹜	niis	100
@@ -39490,8 +39362,7 @@ encoder:
 踝	nim	100
 踝	nimh	100
 白日梦	nimm	100
-婶母	nims	200
-𡜻	nims	100
+婶母	nims	100
 婐	nimw	100
 皖	nin	100
 嫔妃	ninc	100
@@ -39512,7 +39383,6 @@ encoder:
 婉转	nipd	100
 及时行乐	niph	200
 𫝨	niph	100
-𡡡	nipj	100
 踪	nipz	100
 嫔	nir	100
 婉辞	nirg	100
@@ -39613,7 +39483,6 @@ encoder:
 好啊	njob	100
 好呀	njoc	100
 妸	njoe	100
-𡟵	njog	100
 好喝	njoi	100
 好听	njoj	200
 好啦	njoj	100
@@ -39709,8 +39578,6 @@ encoder:
 歧异	nkbk	100
 嫌隙	nkbp	100
 婘	nkbq	100
-𨜏	nkby	200
-𡟃	nkby	100
 踯	nkbz	100
 凤蝶	nkck	100
 歧见	nkcn	100
@@ -39748,7 +39615,6 @@ encoder:
 嫌热	nkjj	100
 孥	nkjn	100
 媊	nkjq	100
-𡡒	nkjs	100
 怒斥	nkjw	100
 妓	nkk	100
 怒怼	nkkc	100
@@ -39799,12 +39665,10 @@ encoder:
 奴役	nkpn	100
 凤尾	nkpp	100
 嫌少	nkpr	100
-好戏连台	nkpy	200
-𡟻	nkpy	100
+好戏连台	nkpy	100
 努	nkq	200
 驽	nkq	100
 嫌犯	nkqb	100
-𡝱	nkqf	100
 努力	nkqj	100
 凤舞	nkqk	100
 驽	nkqn	200
@@ -39863,7 +39727,6 @@ encoder:
 歧视	nkyc	200
 怒视	nkyc	100
 弩箭	nkzk	100
-𡝳	nkzz	100
 此	nl	200
 鼠	nl	100
 姒	nla	100
@@ -39942,7 +39805,6 @@ encoder:
 鼸	nlmx	100
 跷	nln	200
 鼹	nln	100
-𪕨	nlne	100
 此乃	nlnj	100
 鼹鼠	nlnl	100
 跷	nlnq	100
@@ -40066,11 +39928,8 @@ encoder:
 频发	nmlr	100
 步枪	nmma	100
 白森森	nmmm	100
-𡢟	nmnc	100
 频频	nmnm	200
 步步	nmnm	100
-𡢾	nmpj	100
-𡞫	nmpn	100
 步履	nmpp	100
 步行	nmps	100
 步态	nmpw	100
@@ -40095,7 +39954,6 @@ encoder:
 频谱	nmwk	100
 频率	nmwl	100
 如梦初醒	nmyx	100
-𡟇	nmzy	100
 女	nn	200
 跳	nn	100
 魉	nna	100
@@ -40414,7 +40272,6 @@ encoder:
 如诗	nowt	100
 絮语	noww	100
 恕	nox	100
-𡟯	noxe	100
 如要	noxn	100
 好吃懒做	noxr	100
 恕	noxs	100
@@ -40462,7 +40319,6 @@ encoder:
 肯德基	npkf	100
 皋	npkg	100
 妙哉	npkl	100
-𡟛	npkp	100
 女大十八变	npkw	100
 妮	npl	100
 步履维艰	nplk	100
@@ -40515,7 +40371,6 @@ encoder:
 妙法	npvt	100
 妙诀	npwc	100
 妙计	npwk	100
-𡛕	npwt	100
 妙语	npww	100
 媚悦	npxd	100
 好奇心	npxw	100
@@ -40622,7 +40477,6 @@ encoder:
 白净	nrdu	100
 趴着	nrdv	200
 娇羞	nrdv	100
-𡟸	nrdw	100
 白云	nrdy	100
 白	nre	100
 白虎	nreg	100
@@ -40895,8 +40749,7 @@ encoder:
 几台	nryo	100
 白熊	nryu	100
 白衫	nryx	100
-妖言	nryy	200
-𡚸	nryy	100
+妖言	nryy	100
 跹	nrz	100
 姂	nrzf	100
 嫌贫爱富	nrzi	100
@@ -40907,7 +40760,6 @@ encoder:
 娫	nrzy	100
 姨	ns	200
 嫩	ns	100
-𡛦	nsab	100
 𬦯	nsax	100
 姨	nsay	200
 跠	nsay	100
@@ -40969,7 +40821,6 @@ encoder:
 好事多磨	nsug	100
 嫩	nsun	100
 夙	nsus	100
-𡟺	nsux	100
 嫩滑	nsvc	100
 𨂽	nsvd	100
 风平浪静	nsvf	100
@@ -41000,7 +40851,6 @@ encoder:
 此地无银三百两	ntds	100
 风起云涌	ntdv	100
 奸党	ntei	100
-𡠭	ntex	100
 孀	ntf	100
 孀	ntfs	100
 嬉皮	ntge	100
@@ -41013,7 +40863,6 @@ encoder:
 奸	ntj	100
 风雨兼程	ntkh	100
 嬉戏	ntkl	100
-𡤕	ntkx	100
 姥	ntl	100
 姥	ntll	100
 奸细	ntlt	100
@@ -41251,7 +41100,6 @@ encoder:
 娘	nw	100
 好为人师	nwad	100
 凡人	nwar	100
-𨙮	nwbf	100
 嫏	nwbl	100
 嫡出	nwce	100
 凡间	nwci	100
@@ -41326,7 +41174,6 @@ encoder:
 好望角	nwuu	100
 娘胎	nwuy	100
 皎洁	nwvt	100
-𡛻	nwvy	100
 妫	nww	100
 蹴	nwwc	100
 妫	nwwg	100
@@ -41366,8 +41213,7 @@ encoder:
 风帆	nxen	100
 风光	nxes	100
 𬱵	nxew	100
-风	nxf	200
-𠘰	nxf	100
+风	nxf	100
 风琴	nxff	100
 风疹	nxga	100
 风度	nxgk	100
@@ -41531,7 +41377,6 @@ encoder:
 迫于	nzdj	100
 媱	nze	100
 踩点	nzeo	100
-𡡞	nzes	100
 媱	nzey	100
 迫害	nzif	100
 踩空	nzir	100
@@ -41837,7 +41682,6 @@ encoder:
 园囿	odox	100
 味	odp	100
 围屏	odpk	100
-𠸍	odpm	100
 味	odpw	100
 困兽犹斗	odqd	100
 中坚力量	odqi	100
@@ -42342,8 +42186,7 @@ encoder:
 国库券	ogkp	100
 恩威并施	ogkq	100
 吡	ogl	100
-吡	oglb	200
-𠳓	oglb	100
+吡	oglb	100
 固收	ogle	100
 吐故纳新	ogll	100
 固结	oglt	100
@@ -42351,7 +42194,6 @@ encoder:
 固本	ogms	100
 喈	ogn	100
 喈	ognj	100
-𠳭	ognk	100
 固始	ogny	100
 咕咕	ogog	100
 咕哝	ogoi	100
@@ -42462,8 +42304,7 @@ encoder:
 唱和	oiho	100
 国家赔偿	oihr	100
 吃里爬外	oihu	100
-哈密瓜	oihy	200
-𠵌	oihy	100
+哈密瓜	oihy	100
 唱	oii	100
 唱	oiic	100
 喝完	oiid	100
@@ -42537,7 +42378,6 @@ encoder:
 喝汤	oivj	100
 唱法	oivt	100
 喝水	oivv	100
-嗢	oivw	200
 嗢	oivw	100
 喝酒	oivx	100
 喁	oiw	100
@@ -42877,7 +42717,6 @@ encoder:
 叫春	olfa	100
 叱责	olfh	100
 叶绿素	olfl	100
-𠯫	olg	100
 叫座	olga	100
 叫床	olgm	100
 中纪委	olhn	100
@@ -42965,6 +42804,7 @@ encoder:
 啉	omm	100
 呆板	ommh	100
 啉	omml	100
+槑	ommm	100
 噗嗤	omoc	100
 𠺝	omog	100
 噤	omp	100
@@ -43045,8 +42885,7 @@ encoder:
 哚	onmd	200
 𡇙	onmd	100
 吹风机	onmn	100
-囡	onn	200
-𠯆	onn	100
+囡	onn	100
 啮齿	onna	100
 兄妹	onnd	100
 兄嫂	onnn	100
@@ -43540,7 +43379,6 @@ encoder:
 因循	opph	100
 恩德	oppk	100
 嘹	oppl	100
-𠳿	oppw	100
 吵架	opqo	100
 因小失大	opqp	100
 哈尼族	opqq	100
@@ -43558,7 +43396,6 @@ encoder:
 吃得开	opsk	100
 喔	opt	100
 喹	optk	100
-𠷈	optl	100
 喔	optw	100
 恩怨	opub	100
 中小学	opvi	100
@@ -43693,7 +43530,6 @@ encoder:
 另一	oqss	100
 别致	oqsy	200
 吃到	oqsy	100
-𡋾	oqtb	100
 别走	oqtn	100
 吃坏	oqts	100
 别急	oque	100
@@ -44116,7 +43952,6 @@ encoder:
 啫	otiz	100
 哮	otj	100
 吐翠	otjd	100
-𠱼	otjh	100
 吐司	otjs	100
 哮	otjx	100
 噎	otk	100
@@ -44239,7 +44074,6 @@ encoder:
 图样	oumd	100
 图板	oumh	100
 𠹳	oumj	100
-𠰻	oumw	100
 哪些	ounl	100
 哪儿	ounr	100
 吹风	ounx	100
@@ -44330,7 +44164,6 @@ encoder:
 中央军事委员会	ovia	100
 嘿	ovih	100
 吕洞宾	ovij	100
-𠴲	ovit	100
 唾手可得	ovjp	100
 啵	ovk	100
 啵	ovkb	100
@@ -44369,8 +44202,6 @@ encoder:
 咬着	owdv	100
 啼	owe	100
 啼	owet	100
-囄	owfl	100
-𠰍	owfz	100
 嚷	owg	100
 嘀	owgd	100
 咳痰	owgh	100
@@ -44521,7 +44352,6 @@ encoder:
 噜	oyil	100
 唁函	oyjv	100
 忠言逆耳	oykb	100
-𠹌	oyln	100
 吮	oyn	100
 吮	oyns	100
 咍	oyo	100
@@ -45886,6 +45716,7 @@ encoder:
 彻底	plgh	100
 轻音乐	plhp	100
 𰹯	plj	100
+小红书	pljj	300
 小辫子	pljj	200
 得意扬扬	pljj	100
 牵线搭桥	pljm	100
@@ -46002,6 +45833,7 @@ encoder:
 辟邪	pocj	100
 避忌	pocl	100
 避过	pocz	100
+𡰪	pod	100
 小兄弟	podg	100
 劈头	podp	100
 屌	poe	100
@@ -46232,7 +46064,6 @@ encoder:
 车辆	ppps	300
 履行	ppps	200
 车行	ppps	100
-𡘙	pppt	100
 大彻大悟	pppx	100
 尖刀	ppqj	300
 车马	ppqj	200
@@ -46272,7 +46103,6 @@ encoder:
 车流	ppvw	200
 尾注	ppvw	100
 尾	ppw	100
-鿈	ppwc	100
 小小说	ppwd	100
 车市	ppwe	100
 车主	ppwf	100
@@ -47086,7 +46916,6 @@ encoder:
 尘埃	ptty	100
 徒然	ptud	100
 奋争	ptue	100
-𢔁	ptul	100
 尘肺	ptus	100
 街角	ptuu	100
 小老婆	ptvg	100
@@ -47125,6 +46954,7 @@ encoder:
 软垫	pujj	200
 小肚子	pujj	100
 牵肠挂肚	puju	100
+软装	pukt	100
 小肚鸡肠	puku	100
 软梯	pumd	100
 大肠杆菌	pumk	100
@@ -47366,7 +47196,6 @@ encoder:
 太低	pwrh	200
 较低	pwrh	100
 飙升	pwrk	100
-𢓌	pwrl	100
 迟延	pwrn	100
 太保	pwro	100
 小试牛刀	pwrq	100
@@ -47415,7 +47244,6 @@ encoder:
 较浅	pwvl	100
 尽兴	pwvs	200
 迟滞	pwvs	100
-鿉	pww	100
 猋	pwwb	100
 太高	pwwo	300
 较高	pwwo	200
@@ -48037,7 +47865,6 @@ encoder:
 猯	qedt	100
 制动	qedy	100
 乍	qedz	100
-𩥪	qeef	100
 缺点	qeeo	100
 罐	qef	200
 缶	qef	100
@@ -48246,7 +48073,6 @@ encoder:
 猜谜	qfwd	100
 狂妄	qfwl	200
 犯罪率	qfwl	100
-𩢤	qfwy	100
 独眼龙	qfxl	100
 狂言	qfyy	100
 逛	qfz	100
@@ -48815,7 +48641,6 @@ encoder:
 每秒	qmhp	100
 每时	qmic	100
 每日	qmii	100
-𪄴	qmim	100
 繁冗	qmin	100
 繁星	qmir	100
 每晚	qmiu	100
@@ -49529,7 +49354,6 @@ encoder:
 𬳽	qrns	100
 氛围	qrod	200
 狗血喷头	qrod	100
-𤞞	qroy	100
 猴	qrp	200
 氕	qrp	100
 鿫	qrpa	100
@@ -49577,7 +49401,6 @@ encoder:
 狭	qsax	100
 狭隘	qsbk	100
 猼	qscb	100
-𣄎	qscf	100
 年事已高	qscw	100
 独一无二	qsdd	100
 𱅕	qsdl	200
@@ -49957,7 +49780,6 @@ encoder:
 忍	qwxr	100
 忍心	qwxw	200
 方丈	qwxw	100
-𤜥	qwxy	100
 骗补	qwym	100
 方能	qwyu	100
 方言	qwyy	100
@@ -51361,8 +51183,7 @@ encoder:
 先睹为快	rfwx	100
 生育	rfwy	200
 自弃	rfwy	100
-息	rfx	200
-伵	rfx	100
+息	rfx	100
 自怜	rfxa	100
 自忖	rfxc	100
 售票	rfxd	100
@@ -51438,7 +51259,6 @@ encoder:
 敌群	rger	100
 佛光	rges	100
 刮削	rgeu	100
-𠇁	rgey	100
 牛魔王	rgff	100
 俯瞰	rgfj	100
 佛珠	rgfq	100
@@ -51657,7 +51477,6 @@ encoder:
 倾洒	rgvx	100
 舔	rgw	100
 借古讽今	rgwa	100
-𠉛	rgwc	100
 乱说	rgwd	200
 供应商	rgwd	100
 辞让	rgwe	200
@@ -51891,7 +51710,6 @@ encoder:
 伸张	rigz	100
 追赠	rihd	100
 追赃	rihg	100
-𠊙	rihy	100
 倡	rii	100
 偶遇	riic	200
 倡	riic	100
@@ -51958,8 +51776,7 @@ encoder:
 追剧	ripg	100
 𫝈	riph	100
 偶得	ripi	100
-公安局	ripj	200
-𠎠	ripj	100
+公安局	ripj	100
 伸展	ripk	100
 追尾	ripp	100
 自由行	rips	200
@@ -51998,7 +51815,6 @@ encoder:
 追砍	risu	100
 追求	risv	100
 千家万户	risw	100
-𠊿	risx	100
 追到	risy	100
 伫	risz	100
 俚	rit	100
@@ -52221,7 +52037,6 @@ encoder:
 牦牛	rjrt	100
 物像	rjru	100
 特优	rjrx	100
-𠂔	rjrz	100
 特来	rjsd	200
 何来	rjsd	100
 倒打一耙	rjsf	100
@@ -52261,9 +52076,7 @@ encoder:
 偦	rjux	100
 特派	rjvh	100
 物流	rjvw	100
-𤙔	rjvz	100
 牻	rjw	100
-𤘪	rjwd	100
 物主	rjwf	100
 何谈	rjwh	100
 牲畜	rjwl	100
@@ -52513,8 +52326,7 @@ encoder:
 千赫	rktm	100
 升起	rktn	100
 迁都	rktr	100
-供需	rkts	200
-𡉼	rkts	100
+供需	rkts	100
 迁坟	rktu	200
 伊斯坦布尔	rktu	100
 集散地	rkty	100
@@ -52827,6 +52639,7 @@ encoder:
 体弱	rmgd	100
 休克	rmgn	100
 休庭	rmgr	100
+体感	rmgs	100
 体癣	rmgy	100
 体贴	rmhe	100
 体香	rmhi	100
@@ -53150,7 +52963,6 @@ encoder:
 𲎺	rped	100
 伏虎	rpeg	100
 倔	rpej	100
-𠋥	rpfm	100
 偗	rpfs	100
 僻静	rpfu	100
 倨	rpg	100
@@ -53221,7 +53033,6 @@ encoder:
 伏法	rpvt	100
 乔治	rpvy	100
 伏	rpw	100
-伬	rpwc	100
 伏	rpwf	100
 夭	rpy	100
 𫢪	rpzl	100
@@ -53972,9 +53783,8 @@ encoder:
 重办	rsqr	100
 重整旗鼓	rsqt	100
 生而知之	rsqz	100
-例假	rsrc	300
-使假	rsrc	200
-𠆫	rsrc	100
+例假	rsrc	200
+使假	rsrc	100
 重修	rsre	200
 重版	rsre	100
 重生	rsrf	100
@@ -54183,7 +53993,6 @@ encoder:
 牛群	rter	100
 午餐	rteu	100
 选录	rtev	100
-𠒒	rtey	100
 靠	rtf	100
 侍奉	rtfa	200
 先秦	rtfa	100
@@ -54236,9 +54045,8 @@ encoder:
 牛扒	rtjr	100
 告捷	rtjs	100
 丢丑	rtjt	100
-选拔	rtjx	500
-靠拢	rtjx	400
-𠒣	rtjx	300
+选拔	rtjx	400
+靠拢	rtjx	300
 𠜎	rtjx	200
 侾	rtjx	100
 靠近	rtjz	200
@@ -54292,8 +54100,7 @@ encoder:
 选中	rtoe	200
 先遣	rtoe	100
 告	rtog	100
-佶	rtoj	200
-𠏼	rtoj	100
+佶	rtoj	100
 赞叹	rtok	100
 佳品	rtoo	200
 倒胃口	rtoo	100
@@ -54423,8 +54230,7 @@ encoder:
 优越性	rtxr	100
 佳酿	rtxw	100
 佳肴	rtxx	100
-丢	rty	200
-𠉴	rty	100
+丢	rty	100
 丢	rtyd	100
 先祖	rtyh	100
 造神	rtyi	100
@@ -55963,7 +55769,6 @@ encoder:
 僰	seab	100
 天上人间	seac	100
 郪	seb	100
-𨙶	sebp	100
 郪	sebq	100
 刺耳	sebs	100
 刺骨	secj	100
@@ -56002,6 +55807,7 @@ encoder:
 枣子	sejj	200
 一辈子	sejj	100
 丏	sejm	100
+碳基	sekf	100
 硙	sel	100
 枣红	seld	100
 刺绣	selh	100
@@ -56060,7 +55866,6 @@ encoder:
 碳水	sevv	100
 礃	sevz	100
 与虎谋皮	sewg	100
-丅	sex	100
 硵	sexl	100
 刺杀	sexm	100
 严肃性	sexr	100
@@ -57019,7 +56824,8 @@ encoder:
 开课	skwi	100
 开幕词	skwj	100
 刑讯	skwl	100
-形迹	skwm	100
+形迹	skwm	200
+𮵕	skwm	100
 开设	skwn	100
 开启	skwp	300
 开房	skwp	200
@@ -57084,6 +56890,7 @@ encoder:
 武官	slii	100
 瓦窑	slir	100
 一纸空文	sliu	100
+𥒎	slj	100
 武打	sljj	100
 武技	sljk	100
 一意孤行	sljp	100
@@ -57096,7 +56903,6 @@ encoder:
 武将	slku	100
 砬	sll	100
 不经意	slli	100
-碊	sllj	100
 瓦楞	slmf	100
 武林	slmm	100
 武松	slmr	100
@@ -58164,6 +57970,7 @@ encoder:
 事情	soxf	100
 吏	soxl	100
 逼视	soyc	100
+速通	soyu	100
 逼	soz	100
 逼	sozb	100
 逗	sozd	100
@@ -58509,7 +58316,6 @@ encoder:
 一代风流	srnv	100
 破伤风	srnx	100
 救生圈	srok	100
-𥐙	srp	100
 恶作剧	srpg	100
 不分彼此	srpn	100
 开倒车	srpp	100
@@ -58698,6 +58504,7 @@ encoder:
 一共	sskr	300
 一首	sskr	200
 一道	sskr	100
+硬装	sskt	100
 不求甚解	ssku	100
 石英	sskv	100
 破天荒	sskw	100
@@ -59245,8 +59052,7 @@ encoder:
 𬷕	susb	100
 残破	susg	100
 歼灭	sush	100
-殛	susj	200
-𩐁	susj	100
+殛	susj	100
 死刑	susk	200
 裂开	susk	100
 万象更新	susl	300
@@ -59276,6 +59082,7 @@ encoder:
 确	suu	100
 敷脸	suua	100
 敷	suuf	100
+𥒥	suuj	100
 天文馆	suul	100
 一股脑儿	suun	100
 硼	suup	100
@@ -60140,8 +59947,7 @@ encoder:
 雪恨	texe	100
 田垄	texl	100
 雪豹	tezb	100
-𫮑	tezj	200
-壉	tezj	100
+𫮑	tezj	100
 𱗩	tezt	100
 畴	tf	100
 畴	tfcc	100
@@ -60154,7 +59960,6 @@ encoder:
 堽	tfng	100
 男耕女织	tfnl	100
 霸王别姬	tfon	100
-𡐤	tfpq	100
 塄	tfq	100
 塄	tfql	100
 地球仪	tfrw	100
@@ -60362,7 +60167,6 @@ encoder:
 垸	tiny	100
 老字号	tios	200
 考察团	tios	100
-𡄻	tioy	100
 𡐹	tipj	100
 土家族	tiqq	100
 塌方	tiqw	100
@@ -60568,12 +60372,12 @@ encoder:
 老黄牛	tkrt	200
 填	tkrt	100
 填入	tkrw	100
+𡌶	tksb	100
 墙面	tksc	100
 填平	tksd	100
 雨花石	tkss	100
 𲚊	tktd	100
 塔城	tktg	100
-𡎜	tktn	100
 坩埚	tkto	100
 畏首畏尾	tktp	100
 𱖜	tkts	100
@@ -60588,7 +60392,6 @@ encoder:
 墙脚	tkut	100
 墙角	tkuu	100
 霰	tkux	100
-壒	tkva	100
 填满	tkvk	100
 填海	tkvq	100
 霸主	tkwf	100
@@ -60723,6 +60526,7 @@ encoder:
 盐分	tmrq	200
 赤贫	tmrq	100
 鹴	tms	100
+𡊖	tmsb	200
 𤱙	tmsb	100
 盐碱	tmsg	100
 赤豆	tmso	100
@@ -60934,8 +60738,7 @@ encoder:
 超	tno	100
 走吧	tnob	100
 超	tnoc	100
-趣味	tnod	200
-𩂰	tnod	100
+趣味	tnod	100
 起吊	tnoe	100
 超员	tnoh	100
 趌	tnoj	100
@@ -61310,6 +61113,7 @@ encoder:
 声讯	tpwl	100
 畸变	tpwm	100
 畎	tpwq	100
+𡊀	tpwt	100
 老态龙钟	tpxa	100
 赶尽杀绝	tpxl	100
 塽	tpxs	100
@@ -61331,6 +61135,7 @@ encoder:
 男单	tqdi	100
 霉	tqdm	100
 男工	tqds	100
+霉点	tqeo	100
 走马上任	tqer	100
 坊	tqf	100
 霉素	tqfl	100
@@ -61530,8 +61335,7 @@ encoder:
 殾	trkx	100
 𰉪	trky	100
 煮菜	trkz	100
-老	trl	200
-耂	trl	100
+老	trl	100
 教给	trla	100
 𱋾	trlc	100
 老式	trld	100
@@ -61558,7 +61362,6 @@ encoder:
 老本	trms	200
 老母	trms	100
 考核	trmw	100
-𩂯	trmx	100
 老龄	trna	100
 老妪	trnc	100
 教皇	trnf	100
@@ -61573,8 +61376,7 @@ encoder:
 考风	trnx	100
 垧	tro	100
 考中	troe	100
-耇	trog	200
-𡌃	trog	100
+耇	trog	100
 教员	troh	100
 老兄	tron	100
 雨刮器	troo	100
@@ -61710,7 +61512,6 @@ encoder:
 堆笑	trzr	100
 埏	trzs	100
 霆	trzt	100
-𩃀	trzy	100
 干	ts	200
 坏	ts	100
 干坐	tsaa	100
@@ -61923,7 +61724,6 @@ encoder:
 邽	ttbg	100
 雷鸟	ttbw	100
 封	ttc	100
-𡭄	ttcc	100
 土匪	ttce	100
 封	ttcf	100
 土改	ttcl	100
@@ -62104,7 +61904,6 @@ encoder:
 略过	tucz	100
 霁	tud	100
 𰊅	tudc	100
-𩂓	tudd	100
 声名远播	tudj	200
 霁	tudj	100
 幸免于难	tudk	100
@@ -63172,7 +62971,6 @@ encoder:
 桀骜不驯	ufsq	100
 腈	ufu	100
 腈	ufuj	100
-𡕷	ufux	100
 多瑙河	ufvj	100
 触目惊心	ufxx	100
 饱眼福	ufys	100
@@ -63315,7 +63113,6 @@ encoder:
 脘	uinw	100
 䶻	uinz	100
 腥味	uiod	100
-𦞳	uior	100
 脑电图	uiou	100
 腙	uip	100
 胆小	uipj	100
@@ -64459,7 +64256,6 @@ encoder:
 名不虚传	user	100
 腼	usf	100
 腼	usfm	100
-𣁦	usfp	100
 肺癌	usgo	200
 饭来张口	usgo	100
 肺病	usgs	100
@@ -64572,7 +64368,6 @@ encoder:
 急起直追	utkr	100
 脑震荡	utkv	100
 腮红	utld	100
-𦚱	utll	100
 肝部	utlo	100
 脚板	utmh	100
 备查	utmi	100
@@ -66234,7 +66029,8 @@ encoder:
 湖南	vgkc	100
 渡	vgkd	100
 波斯	vgkf	100
-湖北	vgkl	100
+湖北	vgkl	200
+涨薪	vgkl	100
 涨落	vgkv	100
 漉	vgl	100
 沘	vglb	100
@@ -66383,7 +66179,6 @@ encoder:
 消火栓	vhma	100
 测距	vhnc	100
 沸反盈天	vhns	100
-𣵛	vhnx	100
 𰜳	vhny	100
 游乐园	vhod	100
 派遣	vhoe	100
@@ -66773,9 +66568,8 @@ encoder:
 油封	vitt	100
 流星赶月	vitu	100
 深坑	vitw	100
-沉思	vitx	400
-深思	vitx	300
-𲘿	vitx	200
+沉思	vitx	300
+深思	vitx	200
 𲘿	vitx	100
 湿地	vity	100
 敩	viu	100
@@ -67133,8 +66927,7 @@ encoder:
 汉朝	vkki	200
 汉墓	vkki	100
 满载	vkkl	100
-漭	vkkm	200
-𣂎	vkkm	100
+漭	vkkm	100
 满勤	vkko	100
 洴	vkkp	100
 汊道	vkkr	100
@@ -67191,7 +66984,6 @@ encoder:
 涝	vkq	100
 渤	vkqb	100
 灌制	vkqe	100
-𣶼	vkqf	100
 涝	vkql	100
 泄气	vkqq	400
 潮气	vkqq	300
@@ -67229,7 +67021,6 @@ encoder:
 清真寺	vktc	100
 满城	vktg	100
 波茨坦	vkti	100
-𣻺	vktj	100
 泄露	vktn	300
 潮起	vktn	200
 湳	vktn	100
@@ -67255,8 +67046,7 @@ encoder:
 汉文	vkuw	200
 满文	vkuw	100
 溢	vkv	100
-滩涂	vkva	200
-濭	vkva	100
+滩涂	vkva	100
 滋润	vkvc	300
 洪洞	vkvc	200
 满洲	vkvc	100
@@ -67526,7 +67316,6 @@ encoder:
 激动	vndy	100
 沿岸	vneg	100
 激战	vneo	100
-𣳽	vnep	100
 激光	vnes	100
 湟	vnf	100
 手风琴	vnff	100
@@ -68462,7 +68251,6 @@ encoder:
 举杯	vsms	100
 兴校	vsmw	100
 举止	vsne	100
-𣶏	vsnj	100
 洗面奶	vsnn	100
 举国	vsof	200
 兴国	vsof	100
@@ -68517,7 +68305,7 @@ encoder:
 滞胀	vsuz	100
 水到渠成	vsvg	100
 黑不溜秋	vsvh	100
-𣿀	vsvp	100
+𪷫	vsvp	100
 举手	vsvr	100
 泥石流	vsvw	100
 添	vsw	100
@@ -68674,7 +68462,6 @@ encoder:
 法中	vtoe	100
 法国	vtof	100
 洁	vtoj	100
-𤅟	vtol	100
 法器	vtoo	100
 法号	vtos	100
 黠	vtox	100
@@ -69609,7 +69396,8 @@ encoder:
 浮想	vzmf	100
 淫棍	vzmi	100
 浮桥	vzmr	100
-滔	vzn	100
+滔	vzn	200
+𨑾	vzn	100
 淫妇	vzne	100
 㶁	vzng	100
 浮盈	vznk	100
@@ -69651,7 +69439,6 @@ encoder:
 淫亵	vzwj	100
 水乳交融	vzws	100
 涿	vzwz	100
-𨑾	vzx	100
 濦	vzxy	100
 涱	vzz	100
 浮筒	vzzc	100
@@ -69829,8 +69616,9 @@ encoder:
 调换	wcju	100
 训斥	wcjw	100
 调节	wckb	100
-记载	wckl	200
-调戏	wckl	100
+记载	wckl	300
+调戏	wckl	200
+讨薪	wckl	100
 调蓄	wckw	100
 调音	wcli	100
 记	wclj	100
@@ -70223,9 +70011,8 @@ encoder:
 塱	wet	100
 良田	wete	100
 市场	wetj	100
-市域	wetl	300
-塱	wetl	200
-𡏅	wetl	100
+市域	wetl	200
+塱	wetl	100
 朗	weu	100
 朗	weul	100
 诮	weuq	100
@@ -70441,6 +70228,7 @@ encoder:
 诱降	whbu	100
 谈过	whcz	100
 谈资	whdu	100
+谈崩	wheu	100
 课程表	whfg	100
 诟病	whgs	200
 读后感	whgs	100
@@ -70673,7 +70461,6 @@ encoder:
 词性	wjxr	100
 永恒	wjxs	100
 哀兵必胜	wjxu	100
-𢒋	wjxy	100
 永福	wjys	100
 说了算	wjzf	100
 计	wk	200
@@ -70954,6 +70741,7 @@ encoder:
 试验	wlqa	200
 𬣦	wlqa	100
 试制	wlqe	100
+盲猜	wlqf	100
 劾	wlqh	100
 刻刀	wlqj	300
 畜力	wlqj	200
@@ -72283,7 +72071,8 @@ encoder:
 诗文	wtuw	200
 谓	wtuw	100
 诗兴	wtvs	100
-诗词	wtwj	100
+诗词	wtwj	200
+𤱶	wtwj	100
 谓语	wtww	100
 𠅤	wtx	100
 诗友	wtxk	100
@@ -73348,7 +73137,6 @@ encoder:
 酥松	xhmr	100
 灰鼠	xhnl	100
 灰白	xhnr	100
-𢥏	xhoy	100
 灰尘	xhpt	100
 酥软	xhpu	100
 灰狼	xhqw	100
@@ -73604,7 +73392,6 @@ encoder:
 布莱尔	xkup	100
 慎用	xkur	100
 怪胎	xkuy	100
-𢣏	xkva	100
 醋溜	xkvh	100
 愤懑	xkvk	100
 愤激	xkvn	100
@@ -73995,7 +73782,6 @@ encoder:
 酞	xp	100
 恪尽职守	xpbi	100
 覆盖	xpdf	100
-𦒘	xpdx	100
 龙行虎步	xpen	100
 惭	xpjc	100
 㤚	xpjh	200
@@ -74500,7 +74286,6 @@ encoder:
 必然性	xuxr	100
 有心	xuxw	200
 有胆有识	xuxw	100
-𢒰	xuxy	100
 憺	xuy	200
 有	xuy	100
 有劲	xuyd	200
@@ -75058,7 +74843,6 @@ encoder:
 酹	xzcl	100
 龙盘虎踞	xzen	100
 悔之晚矣	xziy	100
-𢛵	xzjz	100
 慎之又慎	xzkx	100
 慆	xzn	200
 迺	xzn	100
@@ -75268,7 +75052,6 @@ encoder:
 鲜味	ydod	100
 鳝	ydos	100
 劲吹	ydou	100
-𧬆	ydoz	100
 袜	ydp	100
 袜	ydpw	100
 劲	ydqj	100
@@ -75408,7 +75191,6 @@ encoder:
 鳙	ygey	100
 被罩	ygfe	100
 被罚	ygfw	100
-𧙖	ygg	100
 褥疮	ygga	100
 祜	ygh	100
 被害	ygif	100
@@ -75764,7 +75546,6 @@ encoder:
 柔婉	yjni	100
 也好	yjnj	100
 柔媚	yjnp	100
-𡛺	yjnr	100
 柔嫩	yjns	100
 预兆	yjnv	100
 婺	yjnw	100
@@ -75882,7 +75663,6 @@ encoder:
 礼节性	ykxr	100
 祝英台	ykyo	100
 褡裢	ykyp	100
-𧬸	ykyt	100
 礼	yl	100
 礼金	ylaa	100
 神经错乱	ylar	100
@@ -76040,7 +75820,6 @@ encoder:
 鲵	ynnn	100
 通风口	ynoo	100
 袽	ynor	100
-𧘌	ynr	200
 礽	ynr	100
 初始化	ynrl	100
 鳈	ynv	100
@@ -76416,7 +76195,6 @@ encoder:
 魳	ysez	100
 福利	yshj	100
 神不守舍	ysia	100
-𧪽	ysij	100
 福安	ysin	100
 福星	ysir	100
 言不由衷	ysiw	100
@@ -76708,7 +76486,6 @@ encoder:
 通讯录	ywev	100
 禳	ywg	100
 礼义廉耻	ywgb	100
-𥛚	ywgc	100
 鿶	ywgl	200
 𱵒	ywgl	100
 禳	ywgr	200
@@ -76804,10 +76581,8 @@ encoder:
 言语	yyww	100
 鲹	yyx	100
 言情	yyxf	100
-鲹	yyxs	300
 鲹	yyxs	200
 𰴂	yyxs	100
-𩺰	yyy	100
 譶	yyyt	100
 言	yyyy	100
 遪	yyzc	100
@@ -76837,7 +76612,6 @@ encoder:
 答问	zaco	100
 舱门	zacw	100
 舱盖	zadf	100
-𥳾	zadg	100
 签单	zadi	100
 签上	zaes	100
 筌	zaf	100
@@ -76909,7 +76683,6 @@ encoder:
 鸼	zbsz	100
 豹	zbw	100
 豹	zbwb	100
-𥫩	zbws	100
 简	zc	200
 舰	zc	100
 箧	zca	100
@@ -76959,8 +76732,7 @@ encoder:
 筒	zco	100
 笸	zcop	100
 舰只	zcor	100
-筒	zcot	200
-𦨴	zcot	100
+筒	zcot	100
 简图	zcou	100
 简史	zcox	100
 𮆏	zcpl	100
@@ -77256,7 +77028,6 @@ encoder:
 受苦	zikg	100
 爱慕	ziki	100
 爱戴	zikl	100
-𥲑	zikm	100
 管状	zikp	100
 笑里藏刀	zikq	100
 管道	zikr	300
